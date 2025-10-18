@@ -1,0 +1,16 @@
+{
+  "hosting": {
+    "public": "C:\\Users\\Lenovo T14\\OneDrive\\Desktop\\Project",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
